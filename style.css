@@ -1,0 +1,187 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+}
+.catalogo-accesorios{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+padding:0 8% 80px;
+}
+
+.catalogo-accesorios .producto{
+background:#171717;
+border-radius:20px;
+overflow:hidden;
+}
+
+.catalogo-accesorios img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+header{
+position:fixed;
+width:100%;
+z-index:100;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(0,0,0,.8);
+backdrop-filter:blur(10px);
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#d1001f;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+}
+
+.hero{
+position:relative;
+height:100vh;
+overflow:hidden;
+}
+
+.video-bg{
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.55);
+}
+
+.hero-content{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+text-align:center;
+z-index:2;
+}
+
+.hero-content h1{
+font-size:90px;
+letter-spacing:8px;
+}
+
+.hero-content p{
+font-size:24px;
+margin:20px 0;
+}
+
+.hero-content button{
+padding:15px 40px;
+border:none;
+border-radius:30px;
+background:#d1001f;
+color:white;
+cursor:pointer;
+}
+
+.titulo{
+text-align:center;
+padding:60px 20px;
+}
+
+.catalogo{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+padding:0 8% 80px;
+}
+
+.producto{
+background:#171717;
+border-radius:20px;
+overflow:hidden;
+transition:.3s;
+}
+
+.producto:hover{
+transform:translateY(-8px);
+}
+
+.producto img{
+width:100%;
+height:350px;
+object-fit:cover;
+}
+
+.producto h3{
+padding:20px;
+}
+
+.specs{
+display:flex;
+justify-content:center;
+gap:10px;
+flex-wrap:wrap;
+padding:0 15px;
+}
+
+.specs span{
+background:#262626;
+padding:8px 12px;
+border-radius:20px;
+}
+
+.producto h4{
+padding:20px;
+color:#ff3b55;
+}
+
+.producto button{
+margin:0 20px 20px;
+padding:12px 20px;
+border:none;
+border-radius:20px;
+background:#d1001f;
+color:white;
+cursor:pointer;
+}
+
+.carrito{
+padding:60px 8%;
+background:#111;
+}
+
+.carrito ul{
+margin:20px 0;
+}
+
+.comprar{
+padding:15px 30px;
+background:#25D366;
+border:none;
+border-radius:25px;
+color:white;
+cursor:pointer;
+}
+
+footer{
+background:black;
+padding:40px;
+text-align:center;
+}

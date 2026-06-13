@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MORVELI Technologies</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">MORVELI</div>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="ofertas.html">Ofertas</a>
+        <a href="accesorios.html">Accesorios</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <div class="carrito-icono">
+        🛒 <span id="contador">0</span>
+    </div>
+</header>
+<section class="titulo">
+    <h2>Accesorios Destacados</h2>
+</section>
+
+<section class="catalogo-accesorios">
+
+    <div class="producto">
+        <img src="img/audifonos.jpg" alt="Audífonos">
+        <h3>Audífonos Bluetooth</h3>
+        <p>Cancelación de ruido</p>
+        <h4>S/. 129</h4>
+        <button onclick="agregar('Audífonos Bluetooth')">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <img src="img/cargador.jpg" alt="Cargador">
+        <h3>Cargador 45W</h3>
+        <p>Carga rápida</p>
+        <h4>S/. 79</h4>
+        <button onclick="agregar('Cargador 45W')">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <img src="img/cable.jpg" alt="Cable">
+        <h3>Cable Tipo C</h3>
+        <p>1 metro reforzado</p>
+        <h4>S/. 25</h4>
+        <button onclick="agregar('Cable Tipo C')">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <img src="img/funda.jpg" alt="Funda">
+        <h3>Funda Premium</h3>
+        <p>Protección completa</p>
+        <h4>S/. 39</h4>
+        <button onclick="agregar('Funda Premium')">
+            Añadir al carrito
+        </button>
+    </div>
+
+</section>
+
+
+<section class="titulo">
+    <h2>Celulares Destacados</h2>
+</section>
+
+<section class="catalogo" id="catalogo">
+
+    <div class="producto">
+        <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=800" alt="">
+        <h3>iPhone 17 Pro Max</h3>
+
+        <div class="specs">
+            <span>📸 48MP</span>
+            <span>⚡ A20 Pro</span>
+            <span>💾 256GB</span>
+        </div>
+
+        <h4>S/. 5,499</h4>
+
+        <button onclick="agregar('iPhone 17 Pro Max')">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=800" alt="">
+        <h3>Galaxy S26 Ultra</h3>
+
+        <div class="specs">
+            <span>📸 200MP</span>
+            <span>⚡ Snapdragon Elite</span>
+            <span>💾 512GB</span>
+        </div>
+
+        <h4>S/. 4,899</h4>
+
+        <button onclick="agregar('Galaxy S26 Ultra')">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?w=800" alt="">
+        <h3>Xiaomi 16 Ultra</h3>
+
+        <div class="specs">
+            <span>📸 Leica Camera</span>
+            <span>⚡ 5G</span>
+            <span>💾 512GB</span>
+        </div>
+
+        <h4>S/. 3,699</h4>
+
+        <button onclick="agregar('Xiaomi 16 Ultra')">
+            Añadir al carrito
+        </button>
+    </div>
+
+</section>
+
+<section class="carrito">
+    <h2>🛒 Mi Carrito</h2>
+
+    <ul id="lista"></ul>
+
+    <button class="comprar" onclick="comprarWhatsapp()">
+        Comprar por WhatsApp
+    </button>
+</section>
+
+<footer>
+    <h3>MORVELI Technologies</h3>
+    <p>📍 Satipo - Perú</p>
+    <p>📱 WhatsApp: 999 999 999</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
